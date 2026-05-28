@@ -1,0 +1,6 @@
+{
+  "name": "辦公室飲料訂購系統",
+  "description": "便利的辦公室每日飲料訂購與統計系統，支援自訂甜度冰塊、分門別類菜單、今日訂單統計、現場訂單增刪等功能。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
